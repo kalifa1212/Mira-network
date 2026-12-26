@@ -46,8 +46,9 @@
                     <version>3.11.0</version>
                     <configuration>
                         <parameters>true</parameters>
-                        <source>${java.version}</source>
-                        <target>${java.version}</target>
+                        <release>17</release>
+<!--                        <source>${java.version}</source>-->
+<!--                        <target>${java.version}</target>-->
                     </configuration>
                 </plugin>
                 <!-- Spring Boot Maven Plugin -->
