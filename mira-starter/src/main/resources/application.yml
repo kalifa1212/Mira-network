@@ -46,7 +46,7 @@ spring:
   main:
     allow-circular-references: true
     allow-bean-definition-overriding: true
-    lazy-initialization: true
+#    lazy-initialization: true
     ## multipart file configuration
     banner-mode: off
   servlet:

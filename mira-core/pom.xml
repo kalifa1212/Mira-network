@@ -144,16 +144,16 @@
 
     <build>
         <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.11.0</version> <!-- Assurez-vous d'avoir une version récente -->
-                <configuration>
-                    <parameters>true</parameters> <!-- C'est cette ligne qui résout le problème -->
-                    <source>${java.version}</source>
-                    <target>${java.version}</target>
-                </configuration>
-            </plugin>
+<!--            <plugin>-->
+<!--                <groupId>org.apache.maven.plugins</groupId>-->
+<!--                <artifactId>maven-compiler-plugin</artifactId>-->
+<!--                <version>3.11.0</version> &lt;!&ndash; Assurez-vous d'avoir une version récente &ndash;&gt;-->
+<!--                <configuration>-->
+<!--                    <parameters>true</parameters> &lt;!&ndash; C'est cette ligne qui résout le problème &ndash;&gt;-->
+<!--                    <source>${java.version}</source>-->
+<!--                    <target>${java.version}</target>-->
+<!--                </configuration>-->
+<!--            </plugin>-->
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
