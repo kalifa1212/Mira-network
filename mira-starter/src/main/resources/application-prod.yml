@@ -1,0 +1,8 @@
+spring:
+  ##  database info
+  datasource:
+    #render connexion reussi
+    url: jdbc:postgresql://dpg-dcnsr2e8bjmc738fn3b0-a.oregon-postgres.render.com:5432/miradb_9xiy
+    username: root
+    password: XVSPqMUfvswJ196AKc8xYC1rZ5GsRfM7
+    driver-class-name: org.postgresql.Driver
