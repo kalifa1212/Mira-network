@@ -22,7 +22,7 @@ COPY --from=build /app/mira-starter/target/mira-starter-1.0.jar mira.jar
 
 EXPOSE 8080
 
-ENTRYPOINT ["java", "-jar", "mira.jar"]
+ENTRYPOINT ["java","-Xms128m", "-Xmx220m", "-XX:MaxMetaspaceSize=120m", "-XX:ReservedCodeCacheSize=32m", "-Xss512k", "-XX:+UseSerialGC", "-XX:MaxRAMPercentage=75.0", "-jar", "mira.jar"]
 
 
 #FROM maven:3.8.5-openjdk-17 As build
