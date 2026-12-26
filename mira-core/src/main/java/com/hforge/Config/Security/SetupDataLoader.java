@@ -86,8 +86,8 @@ public class SetupDataLoader implements ApplicationListener<ContextRefreshedEven
                 "Ambam", "Akom II", "Bikok", "Eseka", "Pouma", "Nkoteng", "Sa’a", "Monatélé", "Makénéné", "Ntui",
                 "Ngomedzap", "Ayos", "Esse", "Okola", "Somalomo", "Campo", "Lolodorf", "Ma’an", "Oveng", "Bengbis"
         };
-
-        Arrays.stream(villes).forEach(ville -> createLocationIfNotFound(ville, paysName));
+        //TODO empecher l'enregistrement des ville des le debu
+        //Arrays.stream(villes).forEach(ville -> createLocationIfNotFound(ville, paysName));
 
         // == create initial user
         createUserIfNotFound("root", "Test", "Test", "test", new ArrayList<>(Arrays.asList(rootRole)),"Makénéné");
