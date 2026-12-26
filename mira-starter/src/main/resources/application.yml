@@ -26,6 +26,7 @@ spring:
     ## End
   jpa:
 #    show-sql: true
+    open-in-view: false
     ##  Hibernate DDL create, update...
     hibernate:
       ddl-auto: update
@@ -45,7 +46,9 @@ spring:
   main:
     allow-circular-references: true
     allow-bean-definition-overriding: true
+    lazy-initialization: true
     ## multipart file configuration
+    banner-mode: off
   servlet:
     multipart:
       enabled: true
