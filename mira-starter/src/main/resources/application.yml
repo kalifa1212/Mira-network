@@ -24,9 +24,14 @@ spring:
             enable: true
           timeout: 8000
     ## End
+    # Limiter les connexions à la base de données
+    datasource:
+      hikari:
+        maximum-pool-size: 3
+        minimum-idle: 1
   jpa:
 #    show-sql: true
-    open-in-view: false
+    open-in-view: true
     ##  Hibernate DDL create, update...
     hibernate:
       ddl-auto: update
@@ -52,9 +57,9 @@ spring:
   servlet:
     multipart:
       enabled: true
-      file-size-threshold: 20MB
-      max-file-size: 20MB
-      max-request-size: 30MB
+      file-size-threshold: 2MB
+      max-file-size: 2MB
+      max-request-size: 5MB
     ## end
     ## allow OPTIONS request
 #  mvc:
@@ -68,6 +73,16 @@ spring:
 #    end
 server:
   port: 8080
+  # Réduire le nombre de threads Tomcat
+  tomcat:
+    threads:
+      max: 10
+      min-spare: 2
+    accept-count: 20
+# Réduire les logs
+logging:
+  level:
+    root: WARN
   # erreur : desactivé page blanche
 #  error:
 #    whitelabel:
@@ -100,15 +115,15 @@ application:
 #          jpa: DEBUG
 
 #actuator management
-management:
-  endpoints:
-    web:
-      exposure:
-        include: health,info,metrics,prometheus
-      base-path: /actuator
-  endpoint:
-    health:
-      show-details: always
+#management:
+#  endpoints:
+#    web:
+#      exposure:
+#        include: health,info,metrics,prometheus
+#      base-path: /actuator
+#  endpoint:
+#    health:
+#      show-details: always
 #HForge Librairy config
 #h-storage:
 #  root-path: ./miraupload
